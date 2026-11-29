@@ -649,6 +649,17 @@
         "pmx": "Lily.pmx"
     },
 	{
+        "id": 40000061,
+        "name": "Lucielle",
+        "weaponType": "Pistols",
+        "element": "Spectro",
+        "gender": "Female",
+        "rarity": 5,
+        "directory": "ww/chars/Lucielle",
+        "image": "ww/WuWa/Lucielle.png",
+        "pmx": "Lucielle.pmx"
+    },
+	{
         "id": 40000060,
         "name": "Anna",
         "weaponType": "Universal",
