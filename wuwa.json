@@ -783,5 +783,16 @@
         "directory": "ww/chars/Liangyu",
         "image": "ww/WuWa/Liangyu.png",
         "pmx": "Liangyu.pmx"
+    },
+	{
+        "id": 4000010,
+        "name": "Xuanqing",
+        "weaponType": "Universal",
+        "element": "Universal",
+        "gender": "Female",
+        "rarity": 6,
+        "directory": "ww/chars/Xuanqing",
+        "image": "ww/WuWa/Xuanqing.png",
+        "pmx": "Xuanqing.pmx"
     }
 ]
