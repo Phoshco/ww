@@ -318,5 +318,16 @@
         "directory": "ww/chars/Lily/Lily_护士服",
         "image": "ww/WuWa/Lily.png",
         "pmx": "Lily.pmx"
+    },
+	{
+        "id": 40000060,
+        "name": "Anna",
+        "weaponType": "Rectifier",
+        "element": "Fusion",
+        "gender": "Female",
+        "rarity": 5,
+        "directory": "ww/chars/Anna",
+        "image": "ww/WuWa/Anna.png",
+        "pmx": "Anna_二阶段.pmx"
     }
 ]
