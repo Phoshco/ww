@@ -671,6 +671,28 @@
         "pmx": "Anna.pmx"
     },
 	{
+        "id": 40000062,
+        "name": "Cairn",
+        "weaponType": "Universal",
+        "element": "Universal",
+        "gender": "Male",
+        "rarity": 5,
+        "directory": "ww/chars/Cairn",
+        "image": "ww/WuWa/Cairn.png",
+        "pmx": "Cairn.pmx"
+    },
+	{
+        "id": 40000063,
+        "name": "Amethyst",
+        "weaponType": "Universal",
+        "element": "Universal",
+        "gender": "Female",
+        "rarity": 5,
+        "directory": "ww/chars/Amethyst",
+        "image": "ww/WuWa/Amethyst.png",
+        "pmx": "Amethyst.pmx"
+    },
+	{
         "id": 4000000,
         "name": "Scar",
         "weaponType": "Universal",
